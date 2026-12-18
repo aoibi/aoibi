@@ -3,7 +3,7 @@
 作ったものを置いています。業務を理解したうえで、AI を使って開発・修正・対応します。
 
 - サイト：https://maruo-works.com
-- X：[@aoimaruo](https://x.com/aoimaruo)
+- X：[@aoibi_maruo](https://x.com/aoibi_maruo)
 
 ### ブラウザでさわれるもの
 
